@@ -97,3 +97,8 @@ main:has(.props)+footer.site{margin-top:0}
 .wm{display:block}.wm img{display:block;width:318px;height:auto}footer .wm img{width:220px}.pw{margin-top:12px}
 @media(max-width:600px){.wm img{width:200px}footer .wm img{width:200px}}
 footer .legal{margin-top:24px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);max-width:92ch;font-size:15px;line-height:1.65}footer .legal h2{font-size:16px;color:#fff;margin:0 0 8px;letter-spacing:0}footer .legal p{margin:0 0 10px}footer .legal a{color:#fff;text-decoration:underline;text-underline-offset:2px}
+/* Miami view: opinion box */
+.view{background:var(--deep);color:#fff;border-radius:26px;box-shadow:var(--sh);padding:34px 36px 36px;margin-top:22px!important}
+.view+.ana{margin-top:22px!important}
+.view h2{color:#fff}.view .tag{color:#9fd3fb}.view p:not(.tag){color:#eef4fa}
+@media(max-width:600px){.view{padding:24px 22px;border-radius:22px;margin-inline:-4px}}
