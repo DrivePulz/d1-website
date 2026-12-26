@@ -183,6 +183,11 @@ footer.site a{color:#D7E4EE;text-decoration:none}
   dl.floors div{grid-template-columns:1fr;gap:4px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* four items in the menu since D1 News was added */
+.mainnav a{white-space:nowrap}
+@media (min-width:1121px){.mainnav{gap:25px}}
+@media (min-width:1121px) and (max-width:1240px){.navtel{display:none}}
+@media (min-width:621px) and (max-width:720px){.mainnav{gap:10px}.mainnav a{font-size:11px;letter-spacing:.03em}}
 </style>
 </head>
 <body>
@@ -197,6 +202,7 @@ footer.site a{color:#D7E4EE;text-decoration:none}
       <a href="/#properties">Listings</a>
       <a href="/#development">Development</a>
       <a href="/#team">Team</a>
+      <a href="/news/">D1 News</a>
     </nav>
     <div class="navright">
       <div class="langsw"><span class="lsw on" aria-current="true">EN</span><a class="lsw" href="https://www.d1propertygroup.com/es/listings/11179-nw-122nd-street-medley/" hreflang="es" lang="es">ES</a></div>
