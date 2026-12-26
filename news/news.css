@@ -138,3 +138,5 @@ footer .ub{display:inline-flex;align-items:center;position:relative;margin-top:1
 .ubox{max-width:620px;padding-bottom:70px}.ubox .sn{color:var(--mut)}.ubox .se{color:#A3261B}
 /* hidden field for robots */
 .sr .hp{position:absolute;left:-9999px;width:1px;height:1px;min-height:0;padding:0}
+/* share window opened from the email */
+.shd h2{padding-right:44px}.shd .share{display:grid;grid-template-columns:1fr 1fr}.shd .share .btn{justify-content:center;min-height:50px;font-size:16px;box-shadow:none}.shd .copy{grid-column:1/-1}.shd .btn.line{box-shadow:inset 0 0 0 1px #AEBBC6}
