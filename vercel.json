@@ -1,0 +1,74 @@
+{
+  "redirects": [
+    {
+      "source": "/10850-nw-21-street-150-miami-fl-33172",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/10850-nw-21-street-150-miami-fl-33172/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/work/10850-nw-21-street-unit100",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/work/10850-nw-21-street-unit100/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/almac-for-sale",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/almac-for-sale/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/work/almac-warehouse-condominium-for-lease",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/work/almac-warehouse-condominium-for-lease/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/8352nw-doral",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/8352nw-doral/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/11403-office-warehouse",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/11403-office-warehouse/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/5931-nw-173rd-dr-b4-miamifl-33015",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/5931-nw-173rd-dr-b4-miamifl-33015/",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
