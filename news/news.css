@@ -70,7 +70,7 @@ body{background:var(--mist)}
 .sec{top:10px;background:none;border:0;margin-top:-30px;pointer-events:none}
 .sec .wrap,.figs .wrap,.brief .wrap,.ask .wrap{width:calc(100% - 56px);max-width:1184px}
 .sec .wrap{background:#fff;border-radius:999px;box-shadow:var(--lift);padding:7px 10px;gap:4px;pointer-events:auto}
-.sec a{padding:0 17px;min-height:44px;display:flex;align-items:center;border:0;border-radius:999px;transition:background .18s}.sec a:hover{background:var(--pale)}.sec a.on{background:var(--deep);color:#fff}
+.sec a{padding:0 17px;min-height:44px;display:flex;align-items:center;border:0;border-radius:999px;transition:background .18s}.sec a:hover{background:var(--pale)}
 .bar{position:fixed;top:0;bottom:auto;z-index:70}
 .card,.it,.row,.pr,.rel{background:#fff;border-radius:var(--md);box-shadow:var(--sh)}
 .it,.row,.pr,.big,.lead{transition:transform .22s,box-shadow .22s}.it:hover,.row:hover,.pr:hover,.big:hover{transform:translateY(-3px);box-shadow:var(--lift)}
