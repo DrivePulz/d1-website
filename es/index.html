@@ -44,7 +44,7 @@
   "url": "https://www.d1propertygroup.com/es/",
   "logo": "https://www.d1propertygroup.com/icon-512.png",
   "image": "https://www.d1propertygroup.com/images/hero-1.jpg",
-  "telephone": "+1-305-588-0282",
+  "telephone": "+1-786-224-1601",
   "email": "info@d1propertygroup.com",
   "address": {
     "@type": "PostalAddress",
@@ -586,7 +586,7 @@ footer .wordsub{color:#7E9BB4}
           <a class="lsw" href="/" hreflang="en" lang="en">EN</a>
           <span class="lsw on" aria-current="true">ES</span>
         </div>
-        <span class="navtel">305-588-0282</span>
+        <span class="navtel">786-224-1601</span>
         <a class="btn sm" href="#contact">Contáctenos</a>
       </div>
     </div>
@@ -870,7 +870,7 @@ footer .wordsub{color:#7E9BB4}
           </div>
           <div class="cl">
             <div class="k">Teléfono</div>
-            <div class="v"><span class="sel">305-588-0282</span> <i class="csep">o</i> <span class="sel">786-224-1601</span></div>
+            <div class="v"><span class="sel">786-224-1601</span></div>
           </div>
           <div class="cl">
             <div class="k">Correo</div>
@@ -882,9 +882,9 @@ footer .wordsub{color:#7E9BB4}
         <h3 style="font-size:25px;margin-bottom:10px">Hable directamente con nosotros</h3>
         <p style="color:var(--muted);font-weight:300;margin-bottom:26px">Díganos el tamaño, el submercado y el tiempo. Le respondemos el mismo día hábil con lo que está disponible y lo que debería costar.</p>
         <div class="reach">
-          <a class="reachbtn primary" href="tel:+13055880282">
+          <a class="reachbtn primary" href="tel:+17862241601">
             <span class="rk">Llamar</span>
-            <span class="rv">305-588-0282</span>
+            <span class="rv">786-224-1601</span>
           </a>
           <a class="reachbtn" href="mailto:info@d1propertygroup.com?subject=Inquiry%20from%20d1propertygroup.com">
             <span class="rk">Correo</span>
@@ -913,7 +913,7 @@ footer .wordsub{color:#7E9BB4}
     <img class="logo-full" src="/images/logo-full-white.png" alt="D1 Property Group, Bienes Raíces y Desarrollo" width="1553" height="618">
     <p style="margin-top:22px;font-weight:300;line-height:1.9;color:#A9C0D4">
       255 Giralda Avenue, 5th Floor, Coral Gables, FL 33134<br>
-      305-588-0282 &nbsp;&middot;&nbsp; 786-224-1601 &nbsp;&middot;&nbsp; info@d1propertygroup.com
+      786-224-1601 &nbsp;&middot;&nbsp; info@d1propertygroup.com
     </p>
     <div class="fbot">
       <span>&copy; 2026 D1 Property Group, LLC</span>
@@ -1051,5 +1051,7 @@ footer .wordsub{color:#7E9BB4}
   }
 })();
 </script>
+<script>/* Analytics: count clicks on D1 phone and email links */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"],a[href^="mailto:"]');if(!a||!window.gtag)return;var h=a.getAttribute('href');if(h.indexOf('mailto:')===0&&(h.indexOf('@d1propertygroup.com')<0||h.indexOf('subject=Correction')>0))return;gtag('event','contact_click',{method:h.indexOf('tel:')===0?'phone':'email'});},true);</script>
 </body>
 </html>
