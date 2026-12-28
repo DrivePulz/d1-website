@@ -20,6 +20,17 @@
  var ro=new ResizeObserver(function(e){e.forEach(function(x){draw(x.target)})});document.querySelectorAll('.chart').forEach(function(s){ro.observe(s)});
  document.addEventListener('click',function(e){var b=e.target.closest('.copy');if(!b)return;navigator.clipboard.writeText(b.dataset.u).then(function(){b.textContent=b.dataset.ok},function(){b.textContent=b.dataset.no})});
  addEventListener('scroll',function(){var h=document.documentElement;document.querySelectorAll('.bar').forEach(function(b){var v=b.closest('.v')||document;b.style.width=(v.querySelector('.body')?Math.min(100,h.scrollTop/(h.scrollHeight-h.clientHeight)*100):0)+'%'})},{passive:true});
+ // rotating sign: turns every 4 seconds; stops with the button, while the pointer or keyboard is on it, and never moves when the reader asks for less motion
+ [].forEach.call(document.querySelectorAll('.sign'),function(s){var l=s.querySelectorAll('li'),b=s.querySelector('button'),i=0,hold=false,off=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  // follows the reader under the menu; its box keeps the full height, so the page does not jump when the sign gets thinner
+  var box=s.parentNode,sec=(s.closest('.v')||document).querySelector('.sec');
+  function stick(){if(!box.offsetParent)return;var t=sec.offsetHeight+(parseFloat(getComputedStyle(sec).top)||0)+6,on;box.style.setProperty('--st',t+'px');on=scrollY>0&&box.getBoundingClientRect().top<=t+.5;if(on===s.classList.contains('thin'))return;box.style.height=on?box.offsetHeight+'px':'';s.classList.toggle('thin',on)}
+  addEventListener('scroll',stick,{passive:true});addEventListener('resize',function(){s.classList.remove('thin');box.style.height='';stick()});stick();
+  function show(){b.setAttribute('aria-pressed',off)}show();if(l.length<2){b.hidden=true;return}
+  b.addEventListener('click',function(){off=!off;show()});
+  s.addEventListener('mouseenter',function(){hold=true});s.addEventListener('mouseleave',function(){hold=false});
+  s.addEventListener('focusin',function(e){hold=e.target!==b});s.addEventListener('focusout',function(){hold=false});
+  setInterval(function(){if(off||hold||document.hidden||!s.offsetParent)return;l.forEach(function(x){x.classList.remove('out')});l[i].className='out';i=(i+1)%l.length;l[i].className='on in'},4000)});
  // sign up
  document.addEventListener('click',function(e){var s=e.target.closest('.shb');if(s){(s.closest('.v')||document).querySelector('.shd').showModal();return}var o=e.target.closest('.su');if(o){(o.closest('.v')||document).querySelector('.sd:not(.shd)').showModal();return}
   var d=e.target.closest('.sd');if(d&&(e.target===d||e.target.closest('.sx')))d.close()});
